@@ -1,8 +1,10 @@
 Vertex MVP runtime
 Copyright (c) 2026 Bakre Lamcharki
 
-This repository contains the assistant runtime code only. Model weights,
-training data, checkpoints, and training code are not distributed here.
+This repository contains the assistant runtime code only. Model weights are
+not stored in this repository; they are distributed separately as a GitHub
+Release asset under Apache-2.0 (see MODEL_LICENSE and docs/MODEL_CARD.md).
+Training data, checkpoints, and training code are not distributed here.
 
 Third-party software and models used or referenced by this runtime retain
 their own licenses:
