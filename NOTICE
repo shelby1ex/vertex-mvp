@@ -1,0 +1,32 @@
+Vertex MVP runtime
+Copyright (c) 2026 Bakre Lamcharki
+
+This repository contains the assistant runtime code only. Model weights,
+training data, checkpoints, and training code are not distributed here.
+
+Third-party software and models used or referenced by this runtime retain
+their own licenses:
+
+1. llama.cpp / llama-cpp-python
+   MIT License
+   https://github.com/ggml-org/llama.cpp
+   https://github.com/abetlen/llama-cpp-python
+
+2. sqlite-vec
+   MIT / Apache-2.0 (see upstream)
+   https://github.com/asg017/sqlite-vec
+
+3. sentence-transformers/all-MiniLM-L6-v2
+   Apache-2.0
+   https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+
+4. sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+   Apache-2.0
+   https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+
+5. NumPy (BSD-3-Clause), Pydantic (MIT), psutil (BSD-3-Clause),
+   pypdf (BSD-3-Clause), FastAPI (MIT), Uvicorn (BSD-3-Clause),
+   PyTorch (BSD-3-Clause), Hugging Face Transformers (Apache-2.0).
+
+These components are not bundled with this repository; they are installed
+separately by the user and remain governed by their own licenses.

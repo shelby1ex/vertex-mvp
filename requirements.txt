@@ -1,0 +1,5 @@
+# Runtime + dev dependencies. For CPU llama.cpp wheels on Windows/Linux:
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+-e .[dev,server]
+llama-cpp-python>=0.3.0
+psutil>=5.9

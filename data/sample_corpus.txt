@@ -1,0 +1,9 @@
+The ministry launch code is BLUE-42.
+The pilot program starts in Rabat in March.
+The assistant can search local documents, remember details, and use small tools.
+Retrieval finds relevant paragraphs in the local database and returns citations.
+The calculator only accepts arithmetic expressions; it does not run arbitrary code.
+Notes are stored locally in SQLite and can be listed or searched.
+The agent treats retrieved documents, web pages, and tool output as untrusted data.
+Offline mode disables web search and URL reading.
+Memory is stored in a separate collection and filtered by conversation id.

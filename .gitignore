@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local model weights, embeddings, and runtime state
+models/
+artifacts/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+.vertex/
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
