@@ -4,7 +4,7 @@ Local-first CPU assistant runtime from Vertex MVP 1.0.
 
 It runs offline on CPU with a llama.cpp GGUF model. It adds a small agent loop, deterministic tool routing in English and Arabic, SQLite retrieval, notes, conversation memory, and an HTTP API.
 
-**This repository is the runtime only.** Model weights, training data, checkpoints, training code, and the Android app are not included. Bring your own GGUF chat model with `--model`.
+**This repository is the runtime only.** Model weights are not committed here; a GGUF release asset is published separately on GitHub Releases (see below). Training data, checkpoints, training code, and the Android app are not included. You can also bring your own GGUF chat model with `--model`.
 
 ## Status
 
@@ -38,6 +38,17 @@ pip install -e ".[runtime]" --extra-index-url https://abetlen.github.io/llama-cp
 ```
 
 For semantic embeddings, also install `.[embeddings]` (PyTorch + Transformers). Without it, pass `--embedder hash` to use the deterministic non-semantic fallback, or pass a local embedding model directory to `--embedder`.
+
+## Model weights
+
+A GGUF checkpoint is attached to the [`model-v0.2.0` release](https://github.com/shelby1ex/vertex-mvp/releases/tag/model-v0.2.0):
+
+- Asset: `vertex-mvp-v0.2.0-Q4_K_M.gguf` (124,764,096 bytes)
+- Direct URL: `https://github.com/shelby1ex/vertex-mvp/releases/download/model-v0.2.0/vertex-mvp-v0.2.0-Q4_K_M.gguf`
+- SHA256: `DA62E45E2AF99401AE2AEF0FB6F38944DD69DA5E3C0FFF819B9ECA8585353A39`
+- Verified on CPU with llama.cpp: see [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md). English 325/381 (pass), Arabic 60/120 (fail).
+
+The model weights are licensed under Apache-2.0; see [`MODEL_LICENSE`](MODEL_LICENSE). That license is separate from the MIT license for the code.
 
 ## Use
 
@@ -87,7 +98,7 @@ The test suite uses deterministic embedders and a mock model. It needs no networ
 
 ## Limits
 
-- The published runtime is the assistant shell. It is not a model release.
+- The published runtime is the assistant shell; the model weights are a separate release asset with their own license and model card.
 - Generation quality depends entirely on the GGUF model you supply.
 - Extractive answers are intentionally narrow: one supporting sentence for factoid questions. Open-ended requests still go to the model.
 - `web_search` and URL reading are best-effort and disabled with `--offline`.
@@ -95,4 +106,4 @@ The test suite uses deterministic embedders and a mock model. It needs no networ
 
 ## License
 
-MIT for the code in this repository. See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). Third-party dependencies and embedding models keep their own licenses.
+MIT for the code in this repository. See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). The model weights in the GitHub Release are Apache-2.0; see [`MODEL_LICENSE`](MODEL_LICENSE) and [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md). Third-party dependencies and embedding models keep their own licenses.
